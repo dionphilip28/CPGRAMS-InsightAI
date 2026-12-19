@@ -1,4 +1,4 @@
-CPGRAMS InsightAI – AI-Powered Government Report Intelligence & RAG Platform
+**CPGRAMS InsightAI – AI-Powered Government Report Intelligence & RAG Platform**
 
 Developed an AI-powered Retrieval-Augmented Generation (RAG) platform to extract, search, and analyze information from 50 CPGRAMS State/UT monthly performance reports. The system converts PDF reports into searchable Markdown documents, processes textual and tabular information, and uses a hybrid retrieval architecture combining FAISS vector search and BM25 keyword search to retrieve relevant context.
 
@@ -14,6 +14,5 @@ Key capabilities:
 - RAG evaluation covering retrieval hit rate, answer correctness, faithfulness, and response latency.
 - Performance monitoring and evaluation result exports.
 
-**Suggested technology stack
-**
+**Suggested technology stack**
 Python | Streamlit | LangChain | FAISS | BM25 | Ollama | Qwen 2.5 7B | Sentence Transformers | NLP | RAG | PyMuPDF / Docling
