@@ -1,0 +1,252 @@
+[
+  {
+    "id": "1",
+    "question": "What was the number of public grievance cases received and redressed by States/UTs in August 2022?",
+    "expected_answer": "47,148 received and 29,119 redressed."
+  },
+  {
+    "id": "2",
+    "question": "How many public grievance cases were received and redressed by States/UTs in September 2022?",
+    "expected_answer": "49,659 received and 42,701 redressed."
+  },
+  {
+    "id": "3",
+    "question": "What was the total pendency of public grievances in States/UTs as of 25 October 2022?",
+    "expected_answer": "1,69,792 grievances."
+  },
+  {
+    "id": "4",
+    "question": "Which state had the highest number of grievances pending for more than 30 days in November 2022, and how many?",
+    "expected_answer": "Bihar, with 18,724 grievances."
+  },
+  {
+    "id": "5",
+    "question": "How many public grievance cases were received and redressed in December 2022?",
+    "expected_answer": "55,291 received and 51,279 redressed."
+  },
+  {
+    "id": "6",
+    "question": "How many Sevottam proposals had been received by January 2023, and for how many States/UTs had grants been released?",
+    "expected_answer": "20 proposals had been received; grants had been released for 14 States/UTs, while 6 proposals were under process."
+  },
+  {
+    "id": "7",
+    "question": "How many grievances were received and redressed by States/UTs in February 2023?",
+    "expected_answer": "54,792 received and 55,233 redressed."
+  },
+  {
+    "id": "8",
+    "question": "On what date was the 127th Report of the Parliamentary Standing Committee submitted to Parliament, as mentioned in the CPGRAMS report?",
+    "expected_answer": "20 March 2023."
+  },
+  {
+    "id": "9",
+    "question": "According to the month-wise grievance table, how many grievances were disposed of in April 2023?",
+    "expected_answer": "55,742 grievances."
+  },
+  {
+    "id": "10",
+    "question": "How many grievances were received and disposed of in May 2023?",
+    "expected_answer": "56,981 received and 65,983 disposed of."
+  },
+  {
+    "id": "11",
+    "question": "On what date did the Minister of State launch the CPGRAMS Monthly Reports for May 2023?",
+    "expected_answer": "21 June 2023."
+  },
+  {
+    "id": "12",
+    "question": "From what date was Bhashini integrated with the CPGRAMS Portal?",
+    "expected_answer": "25 July 2023."
+  },
+  {
+    "id": "13",
+    "question": "How many grievances were received and redressed by States/UTs in August 2023?",
+    "expected_answer": "72,491 received and 82,013 redressed."
+  },
+  {
+    "id": "14",
+    "question": "What was the total pendency of public grievances in States/UTs at the end of September 2023?",
+    "expected_answer": "1,70,921 grievances."
+  },
+  {
+    "id": "15",
+    "question": "How many grievances were received and redressed in October 2023, and what was the month-end pendency?",
+    "expected_answer": "66,547 received; 54,809 redressed; pendency was 1,82,722."
+  },
+  {
+    "id": "16",
+    "question": "How many feedback responses were collected by the BSNL Feedback Call Centre in November 2023?",
+    "expected_answer": "85,019 feedback responses."
+  },
+  {
+    "id": "17",
+    "question": "Which two CPGRAMS-related releases were made by the Minister of State during Good Governance Week on 19 December 2023?",
+    "expected_answer": "The CPGRAMS Annual Report for 2023 and the CPGRAMS Mobile App."
+  },
+  {
+    "id": "18",
+    "question": "On what date did DARPG launch the online hackathon on “Data-driven Innovation for Citizen Grievance Redressal”, and how many problem statements did it contain?",
+    "expected_answer": "2 January 2024; it contained 5 problem statements."
+  },
+  {
+    "id": "19",
+    "question": "How many feedback responses did the BSNL Feedback Call Centre collect in February 2024, and approximately what percentage of citizens expressed satisfaction?",
+    "expected_answer": "87,551 feedback responses; approximately 44% expressed satisfaction."
+  },
+  {
+    "id": "20",
+    "question": "How many public grievance cases were received and redressed in April 2024?",
+    "expected_answer": "59,231 received and 46,043 redressed."
+  },
+  {
+    "id": "21",
+    "question": "How many feedback responses did the Feedback Call Centre collect in May 2024, and what percentage of citizens expressed satisfaction overall?",
+    "expected_answer": "71,996 feedback responses; approximately 49% expressed satisfaction."
+  },
+  {
+    "id": "22",
+    "question": "How many grievances were received and redressed in June 2024, and how many States/UTs had an average closing time beyond 30 days?",
+    "expected_answer": "55,134 received; 69,940 redressed; 32 States/UTs had an average closing time beyond 30 days."
+  },
+  {
+    "id": "23",
+    "question": "How many new users registered on the CPGRAMS Portal in July 2024?",
+    "expected_answer": "79,848 new users."
+  },
+  {
+    "id": "24",
+    "question": "How many new users registered on the CPGRAMS Portal in August 2024?",
+    "expected_answer": "90,684 new users."
+  },
+  {
+    "id": "25",
+    "question": "How many new users registered on the CPGRAMS Portal in September 2024?",
+    "expected_answer": "50,393 new users."
+  },
+  {
+    "id": "26",
+    "question": "How many grievances were received and redressed by States/UTs in October 2024?",
+    "expected_answer": "66,785 received and 74,308 redressed."
+  },
+  {
+    "id": "27",
+    "question": "How many new users registered on the CPGRAMS Portal in November 2024?",
+    "expected_answer": "39,999 new users."
+  },
+  {
+    "id": "28",
+    "question": "How many new users registered on the CPGRAMS Portal in December 2024?",
+    "expected_answer": "56,490 new users."
+  },
+  {
+    "id": "29",
+    "question": "How many new users registered on the CPGRAMS Portal in January 2025?",
+    "expected_answer": "56,214 new users."
+  },
+  {
+    "id": "30",
+    "question": "How many grievances were received and redressed by States/UTs in February 2025?",
+    "expected_answer": "52,464 received and 50,088 redressed."
+  },
+  {
+    "id": "31",
+    "question": "How many new users registered on CPGRAMS between 1 and 28 March 2025?",
+    "expected_answer": "49,912 new users."
+  },
+  {
+    "id": "32",
+    "question": "What were the total grievance receipts, disposals and pendency reported for April 2025 in the Data Summary?",
+    "expected_answer": "Receipts: 73,901; disposal: 57,021; pendency: 2,08,103."
+  },
+  {
+    "id": "33",
+    "question": "What were the total grievance receipts, disposals and pendency reported for May 2025?",
+    "expected_answer": "Receipts: 67,787; disposal: 78,123; pendency: 1,97,787."
+  },
+  {
+    "id": "34",
+    "question": "What were the total grievance receipts, disposals and pendency reported for June 2025?",
+    "expected_answer": "Receipts: 70,768; disposal: 63,135; pendency: 2,05,465."
+  },
+  {
+    "id": "35",
+    "question": "How many grievances were disposed of in July 2025, according to the Data Summary?",
+    "expected_answer": "1,22,915 grievances."
+  },
+  {
+    "id": "36",
+    "question": "What was the grievance pendency reported for August 2025?",
+    "expected_answer": "1,75,349 grievances."
+  },
+  {
+    "id": "37",
+    "question": "How many officers had been trained under the Sevottam Scheme by September 2025, and how many training courses had been completed?",
+    "expected_answer": "31,462 officers trained through 946 training courses."
+  },
+  {
+    "id": "38",
+    "question": "Which state recorded the highest number of new user registrations in October 2025, and how many registrations were recorded?",
+    "expected_answer": "Uttar Pradesh, with 8,442 registrations."
+  },
+  {
+    "id": "39",
+    "question": "What were the total grievance receipts and disposals reported for November 2025?",
+    "expected_answer": "60,450 receipts and 70,598 disposals."
+  },
+  {
+    "id": "40",
+    "question": "What was the grievance pendency reported for December 2025?",
+    "expected_answer": "1,71,535 grievances."
+  },
+  {
+    "id": "41",
+    "question": "How many grievances were received and redressed in January 2026?",
+    "expected_answer": "71,714 received and 64,702 redressed."
+  },
+  {
+    "id": "42",
+    "question": "What was the total grievance pendency reported for February 2026?",
+    "expected_answer": "1,92,877 grievances."
+  },
+  {
+    "id": "43",
+    "question": "How many grievances were received and disposed of in March 2026?",
+    "expected_answer": "83,365 received and 75,245 disposed of."
+  },
+  {
+    "id": "44",
+    "question": "What was the grievance pendency reported for April 2026?",
+    "expected_answer": "2,11,701 grievances."
+  },
+  {
+    "id": "45",
+    "question": "How many grievances were received and disposed of in May 2026?",
+    "expected_answer": "85,900 received and 84,365 disposed of."
+  },
+  {
+    "id": "46",
+    "question": "Which state recorded the maximum number of new user registrations in June 2026, and how many registrations were recorded?",
+    "expected_answer": "Uttar Pradesh, with 15,287 registrations."
+  },
+  {
+    "id": "47",
+    "question": "How many grievances were received by States/UTs in July 2026?",
+    "expected_answer": "1,01,047 grievances."
+  },
+  {
+    "id": "48",
+    "question": "Which state recorded the highest number of new user registrations in August 2026, and how many?",
+    "expected_answer": "West Bengal, with 42,054 registrations."
+  },
+  {
+    "id": "49",
+    "question": "How many grievances were disposed of in September 2026?",
+    "expected_answer": "1,15,168 grievances."
+  },
+  {
+    "id": "50",
+    "question": "What were the grievance receipts, disposals and pendency reported for October 2026?",
+    "expected_answer": "Receipts: 95,430; disposal: 1,05,617; pendency: 2,27,186."
+  }
+]
