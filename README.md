@@ -15,4 +15,5 @@ Key capabilities:
 - Performance monitoring and evaluation result exports.
 
 **Suggested technology stack**
+
 Python | Streamlit | LangChain | FAISS | BM25 | Ollama | Qwen 2.5 7B | Sentence Transformers | NLP | RAG | PyMuPDF / Docling
