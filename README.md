@@ -4,6 +4,7 @@ Developed an AI-powered Retrieval-Augmented Generation (RAG) platform to extract
 
 Integrated a locally hosted LLM using Ollama for context-aware question answering, conversational follow-ups, and source-grounded responses. Built a Streamlit interface with interactive question answering, ground-truth validation, and RAG performance evaluation.
 
+
 Key capabilities:
 - PDF-to-Markdown document extraction and preprocessing.
 - Hybrid retrieval using FAISS and BM25.
@@ -13,6 +14,7 @@ Key capabilities:
 - Ground-truth-based answer validation.
 - RAG evaluation covering retrieval hit rate, answer correctness, faithfulness, and response latency.
 - Performance monitoring and evaluation result exports.
+
 
 **Suggested technology stack**
 
