@@ -14,5 +14,6 @@ Key capabilities:
 - RAG evaluation covering retrieval hit rate, answer correctness, faithfulness, and response latency.
 - Performance monitoring and evaluation result exports.
 
-Suggested technology stack
+**Suggested technology stack
+**
 Python | Streamlit | LangChain | FAISS | BM25 | Ollama | Qwen 2.5 7B | Sentence Transformers | NLP | RAG | PyMuPDF / Docling
